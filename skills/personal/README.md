@@ -6,4 +6,5 @@ Skills tied to my own setup, not promoted in the plugin.
 - **[caveman](./caveman/SKILL.md)** — Ultra-compressed communication mode. Cuts token usage ~75% by dropping filler while keeping full technical accuracy.
 - **[edit-article](./edit-article/SKILL.md)** — Edit and improve articles by restructuring sections, improving clarity, and tightening prose.
 - **[obsidian-vault](./obsidian-vault/SKILL.md)** — Search, create, and manage notes in an Obsidian vault with wikilinks and index notes.
+- **[plan-project](./plan-project/SKILL.md)**: plan a new project at manager altitude as a Linear project, milestones and tickets, with AI-assisted timelines.
 - **[stress-test](./stress-test/SKILL.md)**: stress-test a PRD, tech spec, or prototype implementation by probing for gaps, risks, and unresolved decisions.
